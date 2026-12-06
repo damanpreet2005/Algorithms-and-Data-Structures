@@ -10,26 +10,26 @@ class Solution {
 
         while (!queue.isEmpty()) {
             int size = queue.size();
-            for (int i = 0; i < size; i++) {
-                int[] node = queue.poll();
-                for (int j = 0; j < 4; j++) {
+            int[] node = queue.poll();
+            for (int j = 0; j < 4; j++) {
 
-                    int nextRow = node[0] + DIRS[j][0];
-                    int nextCol = node[1] + DIRS[j][1];
+                int nextRow = node[0] + DIRS[j][0];
+                int nextCol = node[1] + DIRS[j][1];
 
-                    if (nextRow >= 0 && nextRow < n && nextCol >= 0 && nextCol < m 
-                        && grid[nextRow][nextCol] == '1' && !vis[nextRow][nextCol]) {
+                if (nextRow >= 0 && nextRow < n && nextCol >= 0 && nextCol < m 
+                    && grid[nextRow][nextCol] == '1' && !vis[nextRow][nextCol]) {
 
-                        queue.add(new int[]{nextRow, nextCol});
-                        vis[nextRow][nextCol] = true;
+                    queue.add(new int[]{nextRow, nextCol});
+                    vis[nextRow][nextCol] = true;
 
-                    }
                 }
             }
         }
     }
 
     public int numIslands(char[][] grid) {
+        if (grid == null || grid.length == 0) return 0;
+        
         int row = grid.length;
         int col = grid[0].length;
 
