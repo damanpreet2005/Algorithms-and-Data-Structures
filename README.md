@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0442-find-all-duplicates-in-an-array](https://github.com/damanpreet2005/Algorithms-and-Data-Structures/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0733-flood-fill](https://github.com/damanpreet2005/Algorithms-and-Data-Structures/tree/master/0733-flood-fill) |
 | [0875-koko-eating-bananas](https://github.com/damanpreet2005/Algorithms-and-Data-Structures/tree/master/0875-koko-eating-bananas) |
+| [0994-rotting-oranges](https://github.com/damanpreet2005/Algorithms-and-Data-Structures/tree/master/0994-rotting-oranges) |
 | [1304-find-n-unique-integers-sum-up-to-zero](https://github.com/damanpreet2005/Algorithms-and-Data-Structures/tree/master/1304-find-n-unique-integers-sum-up-to-zero) |
 | [1552-magnetic-force-between-two-balls](https://github.com/damanpreet2005/Algorithms-and-Data-Structures/tree/master/1552-magnetic-force-between-two-balls) |
 ## Binary Search
@@ -89,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0079-word-search](https://github.com/damanpreet2005/Algorithms-and-Data-Structures/tree/master/0079-word-search) |
 | [0200-number-of-islands](https://github.com/damanpreet2005/Algorithms-and-Data-Structures/tree/master/0200-number-of-islands) |
 | [0733-flood-fill](https://github.com/damanpreet2005/Algorithms-and-Data-Structures/tree/master/0733-flood-fill) |
+| [0994-rotting-oranges](https://github.com/damanpreet2005/Algorithms-and-Data-Structures/tree/master/0994-rotting-oranges) |
 ## Stack
 |  |
 | ------- |
@@ -127,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0200-number-of-islands](https://github.com/damanpreet2005/Algorithms-and-Data-Structures/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/damanpreet2005/Algorithms-and-Data-Structures/tree/master/0547-number-of-provinces) |
 | [0733-flood-fill](https://github.com/damanpreet2005/Algorithms-and-Data-Structures/tree/master/0733-flood-fill) |
+| [0994-rotting-oranges](https://github.com/damanpreet2005/Algorithms-and-Data-Structures/tree/master/0994-rotting-oranges) |
 | [1971-find-if-path-exists-in-graph](https://github.com/damanpreet2005/Algorithms-and-Data-Structures/tree/master/1971-find-if-path-exists-in-graph) |
 ## DP on Trees
 |  |
