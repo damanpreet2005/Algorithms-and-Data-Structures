@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0733-flood-fill](https://github.com/damanpreet2005/Algorithms-and-Data-Structures/tree/master/0733-flood-fill) |
 | [0875-koko-eating-bananas](https://github.com/damanpreet2005/Algorithms-and-Data-Structures/tree/master/0875-koko-eating-bananas) |
 | [0994-rotting-oranges](https://github.com/damanpreet2005/Algorithms-and-Data-Structures/tree/master/0994-rotting-oranges) |
+| [1020-number-of-enclaves](https://github.com/damanpreet2005/Algorithms-and-Data-Structures/tree/master/1020-number-of-enclaves) |
 | [1304-find-n-unique-integers-sum-up-to-zero](https://github.com/damanpreet2005/Algorithms-and-Data-Structures/tree/master/1304-find-n-unique-integers-sum-up-to-zero) |
 | [1552-magnetic-force-between-two-balls](https://github.com/damanpreet2005/Algorithms-and-Data-Structures/tree/master/1552-magnetic-force-between-two-balls) |
 ## Binary Search
@@ -85,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0543-diameter-of-binary-tree](https://github.com/damanpreet2005/Algorithms-and-Data-Structures/tree/master/0543-diameter-of-binary-tree) |
 | [0547-number-of-provinces](https://github.com/damanpreet2005/Algorithms-and-Data-Structures/tree/master/0547-number-of-provinces) |
 | [0733-flood-fill](https://github.com/damanpreet2005/Algorithms-and-Data-Structures/tree/master/0733-flood-fill) |
+| [1020-number-of-enclaves](https://github.com/damanpreet2005/Algorithms-and-Data-Structures/tree/master/1020-number-of-enclaves) |
 | [1971-find-if-path-exists-in-graph](https://github.com/damanpreet2005/Algorithms-and-Data-Structures/tree/master/1971-find-if-path-exists-in-graph) |
 ## Matrix
 |  |
@@ -96,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0542-01-matrix](https://github.com/damanpreet2005/Algorithms-and-Data-Structures/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/damanpreet2005/Algorithms-and-Data-Structures/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/damanpreet2005/Algorithms-and-Data-Structures/tree/master/0994-rotting-oranges) |
+| [1020-number-of-enclaves](https://github.com/damanpreet2005/Algorithms-and-Data-Structures/tree/master/1020-number-of-enclaves) |
 ## Stack
 |  |
 | ------- |
@@ -137,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0547-number-of-provinces](https://github.com/damanpreet2005/Algorithms-and-Data-Structures/tree/master/0547-number-of-provinces) |
 | [0733-flood-fill](https://github.com/damanpreet2005/Algorithms-and-Data-Structures/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/damanpreet2005/Algorithms-and-Data-Structures/tree/master/0994-rotting-oranges) |
+| [1020-number-of-enclaves](https://github.com/damanpreet2005/Algorithms-and-Data-Structures/tree/master/1020-number-of-enclaves) |
 | [1971-find-if-path-exists-in-graph](https://github.com/damanpreet2005/Algorithms-and-Data-Structures/tree/master/1971-find-if-path-exists-in-graph) |
 ## DP on Trees
 |  |
@@ -167,6 +171,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0130-surrounded-regions](https://github.com/damanpreet2005/Algorithms-and-Data-Structures/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/damanpreet2005/Algorithms-and-Data-Structures/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/damanpreet2005/Algorithms-and-Data-Structures/tree/master/0547-number-of-provinces) |
+| [1020-number-of-enclaves](https://github.com/damanpreet2005/Algorithms-and-Data-Structures/tree/master/1020-number-of-enclaves) |
 | [1971-find-if-path-exists-in-graph](https://github.com/damanpreet2005/Algorithms-and-Data-Structures/tree/master/1971-find-if-path-exists-in-graph) |
 ## Graph Theory
 |  |
