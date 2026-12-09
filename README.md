@@ -81,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0130-surrounded-regions](https://github.com/damanpreet2005/Algorithms-and-Data-Structures/tree/master/0130-surrounded-regions) |
 | [0144-binary-tree-preorder-traversal](https://github.com/damanpreet2005/Algorithms-and-Data-Structures/tree/master/0144-binary-tree-preorder-traversal) |
 | [0200-number-of-islands](https://github.com/damanpreet2005/Algorithms-and-Data-Structures/tree/master/0200-number-of-islands) |
+| [0207-course-schedule](https://github.com/damanpreet2005/Algorithms-and-Data-Structures/tree/master/0207-course-schedule) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/damanpreet2005/Algorithms-and-Data-Structures/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/damanpreet2005/Algorithms-and-Data-Structures/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/damanpreet2005/Algorithms-and-Data-Structures/tree/master/0543-diameter-of-binary-tree) |
@@ -136,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0104-maximum-depth-of-binary-tree](https://github.com/damanpreet2005/Algorithms-and-Data-Structures/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0130-surrounded-regions](https://github.com/damanpreet2005/Algorithms-and-Data-Structures/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/damanpreet2005/Algorithms-and-Data-Structures/tree/master/0200-number-of-islands) |
+| [0207-course-schedule](https://github.com/damanpreet2005/Algorithms-and-Data-Structures/tree/master/0207-course-schedule) |
 | [0542-01-matrix](https://github.com/damanpreet2005/Algorithms-and-Data-Structures/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/damanpreet2005/Algorithms-and-Data-Structures/tree/master/0547-number-of-provinces) |
 | [0733-flood-fill](https://github.com/damanpreet2005/Algorithms-and-Data-Structures/tree/master/0733-flood-fill) |
@@ -176,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Graph Theory
 |  |
 | ------- |
+| [0207-course-schedule](https://github.com/damanpreet2005/Algorithms-and-Data-Structures/tree/master/0207-course-schedule) |
 | [0547-number-of-provinces](https://github.com/damanpreet2005/Algorithms-and-Data-Structures/tree/master/0547-number-of-provinces) |
 | [1971-find-if-path-exists-in-graph](https://github.com/damanpreet2005/Algorithms-and-Data-Structures/tree/master/1971-find-if-path-exists-in-graph) |
 ## Trie
@@ -224,4 +227,12 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0031-next-permutation](https://github.com/damanpreet2005/Algorithms-and-Data-Structures/tree/master/0031-next-permutation) |
+## Topological Sort
+|  |
+| ------- |
+| [0207-course-schedule](https://github.com/damanpreet2005/Algorithms-and-Data-Structures/tree/master/0207-course-schedule) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [0207-course-schedule](https://github.com/damanpreet2005/Algorithms-and-Data-Structures/tree/master/0207-course-schedule) |
 <!---LeetCode Topics End-->
