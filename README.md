@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0229-majority-element-ii](https://github.com/damanpreet2005/Algorithms-and-Data-Structures/tree/master/0229-majority-element-ii) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/damanpreet2005/Algorithms-and-Data-Structures/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0542-01-matrix](https://github.com/damanpreet2005/Algorithms-and-Data-Structures/tree/master/0542-01-matrix) |
+| [0704-binary-search](https://github.com/damanpreet2005/Algorithms-and-Data-Structures/tree/master/0704-binary-search) |
 | [0733-flood-fill](https://github.com/damanpreet2005/Algorithms-and-Data-Structures/tree/master/0733-flood-fill) |
 | [0875-koko-eating-bananas](https://github.com/damanpreet2005/Algorithms-and-Data-Structures/tree/master/0875-koko-eating-bananas) |
 | [0994-rotting-oranges](https://github.com/damanpreet2005/Algorithms-and-Data-Structures/tree/master/0994-rotting-oranges) |
@@ -36,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0033-search-in-rotated-sorted-array](https://github.com/damanpreet2005/Algorithms-and-Data-Structures/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/damanpreet2005/Algorithms-and-Data-Structures/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/damanpreet2005/Algorithms-and-Data-Structures/tree/master/0153-find-minimum-in-rotated-sorted-array) |
+| [0704-binary-search](https://github.com/damanpreet2005/Algorithms-and-Data-Structures/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/damanpreet2005/Algorithms-and-Data-Structures/tree/master/0875-koko-eating-bananas) |
 | [1552-magnetic-force-between-two-balls](https://github.com/damanpreet2005/Algorithms-and-Data-Structures/tree/master/1552-magnetic-force-between-two-balls) |
 ## Sorting
