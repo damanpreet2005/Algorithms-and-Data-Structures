@@ -67,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## String
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/damanpreet2005/Algorithms-and-Data-Structures/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0014-longest-common-prefix](https://github.com/damanpreet2005/Algorithms-and-Data-Structures/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/damanpreet2005/Algorithms-and-Data-Structures/tree/master/0020-valid-parentheses) |
 | [0079-word-search](https://github.com/damanpreet2005/Algorithms-and-Data-Structures/tree/master/0079-word-search) |
@@ -194,6 +195,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/damanpreet2005/Algorithms-and-Data-Structures/tree/master/0001-two-sum) |
+| [0003-longest-substring-without-repeating-characters](https://github.com/damanpreet2005/Algorithms-and-Data-Structures/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0036-valid-sudoku](https://github.com/damanpreet2005/Algorithms-and-Data-Structures/tree/master/0036-valid-sudoku) |
 | [0133-clone-graph](https://github.com/damanpreet2005/Algorithms-and-Data-Structures/tree/master/0133-clone-graph) |
 | [0217-contains-duplicate](https://github.com/damanpreet2005/Algorithms-and-Data-Structures/tree/master/0217-contains-duplicate) |
@@ -220,6 +222,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Sliding Window
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/damanpreet2005/Algorithms-and-Data-Structures/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0424-longest-repeating-character-replacement](https://github.com/damanpreet2005/Algorithms-and-Data-Structures/tree/master/0424-longest-repeating-character-replacement) |
 ## Linked List
 |  |
